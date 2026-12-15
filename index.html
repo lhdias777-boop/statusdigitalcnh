@@ -16,21 +16,24 @@ main{width:min(100%,460px);text-align:center;padding:38px 26px;border:1px solid 
 .mark svg{width:27px;height:27px}
 .brand-name{font-size:20px;color:#2454a0;font-weight:750;letter-spacing:.3px;text-align:left;line-height:1.2}
 .brand-name span{display:block;font-size:11px;font-weight:500;color:#287348;letter-spacing:1.2px;margin-top:5px}
-.spinner{width:54px;height:54px;margin:0 auto 28px;border:5px solid #e5e5e5;border-top-color:#111;border-right-color:#111;border-radius:50%;animation:spin .9s linear infinite}
+.spinner{width:54px;height:54px;margin:0 auto 28px;border:5px solid #e5e5e5;border-top-color:#111;border-right-color:#111;border-radius:50%;animation:spin .9s linear infinite, cores 3.6s linear infinite}
 h1{font-size:clamp(22px,5vw,27px);line-height:1.25;font-weight:650;margin:0 0 12px;color:#111}
 p{margin:0;color:#777;font-size:15px;letter-spacing:.2px}
-.notice{margin-top:30px;padding-top:18px;border-top:1px solid #eee;color:#888;font-size:11px;line-height:1.5}
+.notice{margin-top:18px;padding:0;color:#555;font-size:11px;line-height:1.5}
+@keyframes cores{0%,100%{border-top-color:#2454a0;border-right-color:#2454a0}33%{border-top-color:#168447;border-right-color:#168447}66%{border-top-color:#e7b900;border-right-color:#e7b900}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spinner{animation-duration:2.5s}}
 </style>
 </head>
 <body>
+<div style="width:min(100%,460px);text-align:center">
 <main role="status" aria-live="polite">
-  <div style="font-size:14px;font-weight:700;margin-bottom:24px">Consulte Sua Carteira Online</div>
+
   <div class="spinner" aria-hidden="true"></div>
   <h1>Aguarde em processo de liberação</h1>
   <p>Carregando...</p>
-  <div class="notice">Demonstração visual independente. Nenhuma consulta ou liberação real está em andamento.</div>
 </main>
+  <div class="notice">Demonstração visual independente. Nenhuma consulta ou liberação real está em andamento.</div>
+</div>
 </body>
 </html>
